@@ -1,0 +1,20 @@
+At line:1 char:108
++ ... tfolio-template-2024-10-30-14-22-46-utc\light-version' $files = @('in ...
++                                                            ~~~~~~
+Unexpected token '$files' in expression or statement.
+At line:1 char:232
++ ... og-details.html','projects.html','project-details.html') $old = 'aakk ...
++                                                              ~~~~
+Unexpected token '$old' in expression or statement.
+At line:1 char:263
++ ... ','project-details.html') $old = 'aakkash1947@gmail.com' $new = 'divy ...
++                                                              ~~~~
+Unexpected token '$new' in expression or statement.
+At line:1 char:300
++ ... h1947@gmail.com' $new = 'divyanshunaval700@gmail.com' foreach ($f in  ...
++                                                           ~~~~~~~
+Unexpected token 'foreach' in expression or statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordEx 
+   ception
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
