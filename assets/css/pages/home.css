@@ -2208,3 +2208,30 @@ textarea.contact-form-control {
   border-top: 1px solid rgba(8, 8, 8, 0.1);
   border-bottom: 1px solid rgba(8, 8, 8, 0.1);
 }
+/* ========================= */
+/* RESPONSIVE MOBILE FIXES   */
+/* ========================= */
+@media (max-width: 767px) {
+  .contact-spin {
+    display: none !important;
+  }
+  .service-contact-card-footer p {
+    font-size: 0.875rem !important;
+    line-height: 1.5 !important;
+  }
+}
+@media (max-width: 575px) {
+  .hero-title {
+    font-size: 3rem !important;
+  }
+  .say-hello-email {
+    font-size: 0.875rem !important;
+    word-break: break-all !important;
+  }
+  .prcing-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .blog-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
